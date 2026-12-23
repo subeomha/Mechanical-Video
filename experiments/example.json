@@ -1,0 +1,36 @@
+{
+ "same": false,
+ "base": {
+  "video_path": "samples/input.mp4",
+  "duration_s": 5,
+  "size": "480p",
+  "seed": 1,
+  "prompt": "Two robots wave to each other in an empty white room, soft light from the left.",
+  "people": [
+   {
+    "who": "orange robot",
+    "image_path": "samples/a_full.png",
+    "views": [
+     "samples/a_face.png"
+    ],
+    "look": "One is a round white robot with green lights on its chest."
+   },
+   {
+    "who": "blue robot",
+    "image_path": "samples/b_full.png",
+    "look": "The other is a tall silver robot with a square head."
+   }
+  ]
+ },
+ "runs": {
+  "first": {},
+  "large": {
+   "size": "720p"
+  },
+  "no_face_view": {
+   "tuning": {
+    "face_view": false
+   }
+  }
+ }
+}

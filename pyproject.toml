@@ -1,0 +1,9 @@
+[project]
+name = "mechanical-video"
+version = "0.1.0"
+description = "GPU 서버의 SCAIL-2로 영상 속 인물을 바꾸거나 움직임을 옮기는 MCP 서버"
+requires-python = ">=3.12"
+dependencies = ["mcp", "av", "pillow", "numpy", "opencv-python-headless"]
+
+[dependency-groups]
+dev = ["onnxruntime"]

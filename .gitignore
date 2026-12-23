@@ -1,0 +1,31 @@
+# 그림과 영상은 어떤 것도 올리지 않는다
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.[aA][vV][iI][fF]
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+# 파이썬 환경과 임시 파일
+.venv/
+__pycache__/
+# 만든 영상과 그림, 받은 평가 모델
+outputs/
+tools/models/
+# 실험 기록과 입력
+experiments/*
+!experiments/example.json
+# 개인 조사 메모
+*조사.md
+
+# 인물이 없는 로고와 아키텍처 그림만 예외
+!/Mechanical-Video_logo.png
+!/docs/architecture.png
