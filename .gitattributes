@@ -1,0 +1,3 @@
+# 서버(Linux)로 보내는 파일이 있어 Windows에서 받아도 줄바꿈을 바꾸지 않는다
+* text=auto eol=lf
+*.png binary
